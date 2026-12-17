@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task completion notification",
+    "description": "Shows a Windows desktop notification whenever a DSH task finishes, including why it ended, how long it took and a short preview of the final answer.",
+    "detail": "README.md"
+  }
+}

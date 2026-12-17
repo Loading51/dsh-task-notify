@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "任务完成桌面通知",
+    "description": "DSH 每完成一轮任务时弹出 Windows 桌面通知，包含结束原因、耗时和最终回答的简短摘要。",
+    "detail": "README.md"
+  }
+}
