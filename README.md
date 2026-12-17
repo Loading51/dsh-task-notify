@@ -6,6 +6,18 @@
 
 需要 Windows 10/11 上的 DSH Desktop；本包在 DSH Desktop 0.3.0-rc.3 上开发和验证，较旧版本未验证。无需安装任何依赖。
 
+### 方式一：从 GitHub 直接安装（推荐）
+
+仓库：<https://github.com/Loading51/dsh-task-notify>
+
+把下面这句话发给你的 DSH，让它从 GitHub 安装并启用：
+
+> 请通过插件管理工具从 GitHub 安装并启用 DSH 插件 `github:Loading51/dsh-task-notify`。它叫 dsh-task-notify，是 Windows 任务完成桌面通知插件。安装后请确认已启用。
+
+DSH 会自动下载安装，不需要你手动下载文件或保留某个文件夹。
+
+### 方式二：从本地文件夹安装（离线包）
+
 1. 把整个 `dsh-task-notify` 文件夹放到一个以后不会移动或删除的位置，例如 `C:\Users\<你>\Documents\dsh-plugins\dsh-task-notify`。DSH 安装的是指向这个目录的链接，装好后请保留该目录。
 2. 在 DSH Desktop 中打开「插件」→「添加插件」（Add plugin），选择这个 `dsh-task-notify` 文件夹，然后安装并启用「任务完成桌面通知」。
 3. 也可以直接把下面这句话发给 DSH，让它代你安装：
